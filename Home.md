@@ -1,1 +1,1 @@
-Welcome to the LyraTowerDefence wiki!
+Welcome to the LyraTowerDefense wiki!
