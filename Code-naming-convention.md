@@ -1,5 +1,5 @@
 * [Атрибуты (Attribute)](https://github.com/alexeychallenger/LyraTowerDefense/wiki/Attributes)
-* Классы/структуры/интерфейсы
+* [Классы/структуры/интерфейсы](https://github.com/alexeychallenger/LyraTowerDefense/wiki/Class-struct-interface)
 * Основные члены классов/структур/интерфейсов
 * Перечисления (Enum)
 * Порядок объявления членов классов/структур/интерфейсов
