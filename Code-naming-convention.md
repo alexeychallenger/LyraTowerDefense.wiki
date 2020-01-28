@@ -1,9 +1,9 @@
 * [Атрибуты (Attribute)](https://github.com/alexeychallenger/LyraTowerDefense/wiki/Attributes)
 * [Классы/структуры/интерфейсы](https://github.com/alexeychallenger/LyraTowerDefense/wiki/Class-struct-interface)
 * [Основные члены классов/структур/интерфейсов](https://github.com/alexeychallenger/LyraTowerDefense/wiki/Main-members-of-class-struct-interface)
-* Перечисления (Enum)
-* Порядок объявления членов классов/структур/интерфейсов
-* Правила переноса блоков кода
+* [Перечисления (Enum)](https://github.com/alexeychallenger/LyraTowerDefense/wiki/Enum)
+* [Порядок объявления членов классов/структур/интерфейсов](https://github.com/alexeychallenger/LyraTowerDefense/wiki/Define-order-of-class-struct-interface-members)
+* [Правила переноса блоков кода](https://github.com/alexeychallenger/LyraTowerDefense/wiki/Code-blocks-layout-rules)
 
 Общие правила именования:
 
