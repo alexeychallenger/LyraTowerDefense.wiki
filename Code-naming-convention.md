@@ -1,4 +1,4 @@
-* Атрибуты (Attribute)
+* [Атрибуты (Attribute)](https://github.com/alexeychallenger/LyraTowerDefense/wiki/Attributes)
 * Классы/структуры/интерфейсы
 * Основные члены классов/структур/интерфейсов
 * Перечисления (Enum)
