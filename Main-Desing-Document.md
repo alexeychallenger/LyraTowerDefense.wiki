@@ -67,3 +67,19 @@
 
 Игроку при старте и в последствии игры представляется история в виде текстовых сообщений. Он может прочитать либо пропустить фрагменты истории. Игрок входит в цикл из подготовительной и оборонительной фазы на протяжении всей игры пока здоровье замка не опустится до нулевой отметки либо пока поставленная игроку цель не будет выполнена. В подготовительном режиме за золото игрок покупает и строит на игровой карте башни и ловушки из представленного списка. Некоторые постройки можно построить достигнув определенного этапа сюжетного режима. При нажатии кнопки "Начать волну" игра переходит в оборонительный режим, где игрок может управлять активацией и починкой ловушек. Игрок переходит в подготовительную фазу при уничтожении всех врагов.
 
+## Интерфейс
+
+* [Иерархия сцен (Главное меню)](https://drive.google.com/open?id=1-1NL72qdek6g1EFA79thq4fuEIU95-JX)
+
+* [Главное меню](https://drive.google.com/open?id=11Z-5PXWru3Q9qA6fMbCjpJabhg915Xb6)
+* [Режимы игры](https://drive.google.com/open?id=1HkJItXs9Tdr_a7fuFSMcPQP09yJL4n4n)
+* [Сложность игры](https://drive.google.com/open?id=1ftgM4HX9QNqTAjdLa7yFm4SeiSh8g1b-)
+* [Список миссий](https://drive.google.com/open?id=1-AF2g5HkrlLA_y5bOPKpJdHDYo7FgOgR)
+* [Информация башен и ловушек](https://drive.google.com/open?id=1bReTOMLgLTPQnb6cs8WcfaOmeusb6muE)
+* [Игровая пауза](https://drive.google.com/open?id=1iIol5rcr6BEkj6Wc2QLqf1ndYqCXRvUC)
+* [Окошко с сюжетом (Перед волнами)](https://drive.google.com/open?id=1ApPxpAp5pu_73i80153N0TepgTHWuiHH)
+* [Оповещение о волне](https://drive.google.com/open?id=1ELyL3iMx6jMBvduYJWYUvhM8XOsVkJql)
+* [Игровой интерфейс (Замок)](https://drive.google.com/open?id=1wanjNQV7bCK52xpD7VfAgUbf6B0Ts4G-)
+* [Игровой интерфейс (Ловушки)](https://drive.google.com/open?id=1WbgQWgXhliGVoENRX4NNVarBEN00glSz)
+* [Игровой интерфейс (Башни)](https://drive.google.com/open?id=1cTc-4xCgXYHkS-f4VMRL60mxUOJ5I01Z)
+* [Игровой интерфейс (Абилки)](https://drive.google.com/open?id=18eJnRE_rakyCTFyljHWcBIpFeiH4Zxur)
