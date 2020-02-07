@@ -83,3 +83,7 @@
 * [Игровой интерфейс (Ловушки)](https://drive.google.com/open?id=1WbgQWgXhliGVoENRX4NNVarBEN00glSz)
 * [Игровой интерфейс (Башни)](https://drive.google.com/open?id=1cTc-4xCgXYHkS-f4VMRL60mxUOJ5I01Z)
 * [Игровой интерфейс (Абилки)](https://drive.google.com/open?id=18eJnRE_rakyCTFyljHWcBIpFeiH4Zxur)
+
+// Описать проблему закрытия пути врагам
+// добавить кнопку отмены в интерфейс
+// добавить прогресс волны
