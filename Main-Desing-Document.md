@@ -75,14 +75,17 @@
 * [Режимы игры](https://drive.google.com/open?id=1HkJItXs9Tdr_a7fuFSMcPQP09yJL4n4n)
 * [Сложность игры](https://drive.google.com/open?id=1ftgM4HX9QNqTAjdLa7yFm4SeiSh8g1b-)
 * [Список миссий](https://drive.google.com/open?id=1-AF2g5HkrlLA_y5bOPKpJdHDYo7FgOgR)
-* [Информация башен и ловушек](https://drive.google.com/open?id=1bReTOMLgLTPQnb6cs8WcfaOmeusb6muE)
+* [Информация башен и ловушек (Ночь)](https://drive.google.com/open?id=1bReTOMLgLTPQnb6cs8WcfaOmeusb6muE)
+* [Информация ловушек (День)](https://drive.google.com/open?id=1bReTOMLgLTPQnb6cs8WcfaOmeusb6muE) //new
 * [Игровая пауза](https://drive.google.com/open?id=1iIol5rcr6BEkj6Wc2QLqf1ndYqCXRvUC)
 * [Окошко с сюжетом (Перед волнами)](https://drive.google.com/open?id=1ApPxpAp5pu_73i80153N0TepgTHWuiHH)
 * [Оповещение о волне](https://drive.google.com/open?id=1ELyL3iMx6jMBvduYJWYUvhM8XOsVkJql)
-* [Игровой интерфейс (Замок)](https://drive.google.com/open?id=1wanjNQV7bCK52xpD7VfAgUbf6B0Ts4G-)
-* [Игровой интерфейс (Ловушки)](https://drive.google.com/open?id=1WbgQWgXhliGVoENRX4NNVarBEN00glSz)
-* [Игровой интерфейс (Башни)](https://drive.google.com/open?id=1cTc-4xCgXYHkS-f4VMRL60mxUOJ5I01Z)
-* [Игровой интерфейс (Абилки)](https://drive.google.com/open?id=18eJnRE_rakyCTFyljHWcBIpFeiH4Zxur)
+* [Игровой интерфейс (Кнопка Замок)](https://drive.google.com/open?id=1wanjNQV7bCK52xpD7VfAgUbf6B0Ts4G-) //upd
+* [Игровой интерфейс (Кнопка Ловушки)](https://drive.google.com/open?id=1WbgQWgXhliGVoENRX4NNVarBEN00glSz) //upd
+* [Игровой интерфейс (Кнопка Башни)](https://drive.google.com/open?id=1cTc-4xCgXYHkS-f4VMRL60mxUOJ5I01Z) //upd
+* [Игровой интерфейс (Абилки)](https://drive.google.com/open?id=18eJnRE_rakyCTFyljHWcBIpFeiH4Zxur) //upd
+* [Игровой интерфейс (Доп. инфа)](https://drive.google.com/open?id=1bn0uN-39kQ807ijHzfTISC5KEvEXpub8) //new
+* [Игровой интерфейс (Режим строительства)](https://drive.google.com/open?id=1mtd7t2sj9naDP0952fcEYi8pBqMxyGjb) //upd
 
 // Описать проблему закрытия пути врагам
 // добавить кнопку отмены в интерфейс
